@@ -1,0 +1,8 @@
+{
+  "slug": "critique-widget",
+  "version": "2.2.1",
+  "sha256": "72dd2a36be2cf108a9dbd50571f4a1935d24451884a19e54afc03a42d7f29246",
+  "package": "https://updates.midnightninjas.com/critique-widget-2.2.1-72dd2a36be2cf108a9dbd50571f4a1935d24451884a19e54afc03a42d7f29246.zip",
+  "requires": "6.4",
+  "requires_php": "8.0"
+}
